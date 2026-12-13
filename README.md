@@ -10,7 +10,7 @@ Tabbie extends Dalamud's docking system by bringing standard window functionalit
 2. Under **Custom Plugin Repositories**, paste this link:
 
    ```
-   https://raw.githubusercontent.com/AruteOwO/TabbieRepo/main/repo.json
+   https://raw.githubusercontent.com/AruteOwO/Tabbie/main/repo.json
    ```
 
 3. Click **+**, then save.

@@ -1,23 +1,23 @@
 [
-{
-    "Author":  "Rin",
-    "Name":  "Tabbie",
-    "InternalName":  "Tabbie",
-    "AssemblyVersion":  "0.2.39.0",
-    "DalamudApiLevel":  15,
-    "ApplicableVersion":  "any",
-    "Punchline":  "Make grouped windows behave like individual windows.",
-    "Description":  "Tabbie extends Dalamud\u0027s docking system by bringing standard window functionality to grouped windows. Collapse, expand, pin, and enable click-through while keeping your tabs accessible.\n\nUse /tabbie to view your current tab groups or /tabbie restore to restore all groups.",
-    "Tags":  [
-                 "ui",
-                 "windows",
-                 "tabs",
-                 "docking",
-                 "window management"
-             ],
-    "RepoUrl":  "https://github.com/AruteOwO/TabbieRepo",
-    "IconUrl":  "https://raw.githubusercontent.com/AruteOwO/TabbieRepo/main/icon.png",
-    "DownloadLinkInstall":  "https://raw.githubusercontent.com/AruteOwO/TabbieRepo/main/latest.zip",
-    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/AruteOwO/TabbieRepo/main/latest.zip"
-}
+  {
+    "Author": "Rin",
+    "Name": "Tabbie",
+    "InternalName": "Tabbie",
+    "AssemblyVersion": "0.2.39.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "Make grouped windows behave like individual windows.",
+    "Description": "Tabbie extends Dalamud's docking system by bringing standard window functionality to grouped windows. Collapse, expand, pin, and enable click-through while keeping your tabs accessible.\n\nUse /tabbie to view your current tab groups or /tabbie restore to restore all groups.",
+    "Tags": [
+      "ui",
+      "windows",
+      "tabs",
+      "docking",
+      "window management"
+    ],
+    "RepoUrl": "https://github.com/AruteOwO/Tabbie",
+    "IconUrl": "https://raw.githubusercontent.com/AruteOwO/Tabbie/main/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/AruteOwO/Tabbie/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/AruteOwO/Tabbie/main/latest.zip"
+  }
 ]
