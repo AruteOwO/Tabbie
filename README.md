@@ -12,7 +12,7 @@ For example, save Penumbra, Glamourer, and Customize+ as **Modding**. The next t
 
 ## Installation
 
-Tabbie is a third-party plugin for FINAL FANTASY XIV. This guide covers **v0.2.75**. If your installed version is older, some features may be unavailable.
+Tabbie is a third-party plugin for FINAL FANTASY XIV. This guide covers **v0.2.78**. If your installed version is older, some features may be unavailable.
 
 1. Type `/xlsettings` in game and open **Experimental**.
 2. Under **Custom Plugin Repositories**, paste the following URL.
@@ -73,6 +73,8 @@ Open **☰** on a grouped window to change how that group behaves.
 Each slider has its own **Reset** button. Opacity and blur follow the same set of windows even if you reorder the tabs.
 
 ## Settings
+
+Tabbie shows release notes once after an update. Select **Changelog** in the settings header to read them again.
 
 | Option | Choices |
 | --- | --- |
