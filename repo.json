@@ -3,7 +3,7 @@
     "Author":  "Rin",
     "Name":  "Tabbie",
     "InternalName":  "Tabbie",
-    "AssemblyVersion":  "0.2.75.0",
+    "AssemblyVersion":  "0.2.78.0",
     "DalamudApiLevel":  15,
     "ApplicableVersion":  "any",
     "Punchline":  "Make grouped windows behave like individual windows.",
